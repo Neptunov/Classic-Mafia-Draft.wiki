@@ -29,7 +29,7 @@ Ready to get started? Navigate through the Wiki to configure your tournament:
 1. **[Installation & Setup](Installation-&-Setup):** Learn how to build the app, find your local IP address, and initialize your master password.
 2. **[The Admin Console](wiki-link-here):** A guide to creating tables, reading the Overview Plates, and using Global Debug mode safely.
 3. **[Tournament Modes Explained](Tournament-Modes-Explained):** Detailed breakdowns of *Shared Tablet Mode* vs. *Single Device Mode* (and how to properly seat players).
-4. **[Stream Overlays (OBS)](wiki-link-here):** Step-by-step instructions for adding the stream to OBS, verifying it in the Admin panel, and aligning the 3D cards.
+4. **[Stream Overlays (OBS)](Stream-Overlays-(OBS)-Integration):** Step-by-step instructions for adding the stream to OBS, verifying it in the Admin panel, and aligning the 3D cards.
 5. **[The Moderator (Judge) View](The-Moderator-(Judge)-View):** A cheat sheet for live moderation, tracking colors, and handling player disconnects.
 
 ---
