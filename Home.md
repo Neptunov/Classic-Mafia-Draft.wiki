@@ -31,3 +31,7 @@ Ready to get started? Navigate through the Wiki to configure your tournament:
 3. **[Tournament Modes Explained](wiki-link-here):** Detailed breakdowns of *Shared Tablet Mode* vs. *Single Device Mode* (and how to properly seat players).
 4. **[Stream Overlays (OBS)](wiki-link-here):** Step-by-step instructions for adding the stream to OBS, verifying it in the Admin panel, and aligning the 3D cards.
 5. **[The Moderator (Judge) View](wiki-link-here):** A cheat sheet for live moderation, tracking colors, and handling player disconnects.
+
+---
+
+*🤖 **Development Transparency Notice:** The core architecture, application logic, and tournament rules for this project were designed and directed by the human developer. Artificial Intelligence (specifically Google's Gemini) was utilized as an advanced pair-programming assistant to generate boilerplate syntax, optimize CSS layouts, debug React race conditions, and draft this Wiki documentation.*
