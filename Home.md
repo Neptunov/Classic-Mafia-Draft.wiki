@@ -32,6 +32,7 @@ Ready to get started? Navigate through the Wiki to configure your tournament:
 4. **[Stream Overlays (OBS)](Stream-Overlays-(OBS)-Integration):** Step-by-step instructions for adding the stream to OBS, verifying it in the Admin panel, and aligning the 3D cards.
 5. **[The Moderator (Judge) View](The-Moderator-(Judge)-View):** A cheat sheet for live moderation, tracking colors, and handling player disconnects.
 6. **[The Storage Vault (v0.3.0 Architecture)](The-Storage-Vault-(v0.3.0-Architecture)):** New local data protection system documentation.
+7. **[i18n & RTL Architecture (v0.3.1+)](i18n-&-RTL-Architecture-(v0.3.1-)):** Dynamic Context Provider to manage languages.
 
 ---
 
