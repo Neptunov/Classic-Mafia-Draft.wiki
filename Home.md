@@ -33,6 +33,7 @@ Ready to get started? Navigate through the Wiki to configure your tournament:
 5. **[The Moderator (Judge) View](The-Moderator-(Judge)-View):** A cheat sheet for live moderation, tracking colors, and handling player disconnects.
 6. **[The Storage Vault (v0.3.0 Architecture)](The-Storage-Vault-(v0.3.0-Architecture)):** New local data protection system documentation.
 7. **[i18n & RTL Architecture (v0.3.1+)](i18n-&-RTL-Architecture-(v0.3.1-)):** Dynamic Context Provider to manage languages.
+8. **[Asset Pack Manager & Cropping Studio](Asset-Pack-Manager-&-Cropping-Studio):** Custom Asset Engine to manage card and tray textures and a GUI to import, export or create your own asset packs.
 
 ---
 
